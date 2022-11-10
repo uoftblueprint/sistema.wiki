@@ -6,7 +6,7 @@ App architecture:
 * [Example API Service File](https://github.com/uoftblueprint/sistema/wiki/Example-API-Service-File)
 
 Model Documentation: 
-* [Models and AsyncStorage Keys](https://github.com/uoftblueprint/sistema/wiki/Models-and-AsyncStorage-Keys)
+* Models
 * react-native-fs file paths
 
 API Documentation: 
