@@ -18,5 +18,5 @@ API Documentation:
 Help Pages:
 
 * [A Guide to Branching](https://github.com/uoftblueprint/sistema/wiki/A-Guide-to-Branching)
-* [A Guide to Bug Fixing](https://github.com/uoftblueprint/the-period-purse/wiki/A-Guide-to-Bug-Fixing)
-* [Tips on how to do Code Reviews](https://github.com/uoftblueprint/the-period-purse/wiki/Tips-on-how-to-Code-Reviews)
+* [A Guide to Bug Fixing](https://github.com/uoftblueprint/sistema/wiki/A-Guide-to-Bug-Fixing)
+* [Tips on how to do Code Reviews](https://github.com/uoftblueprint/sistema/wiki/Tips-on-how-to-Code-Reviews)
