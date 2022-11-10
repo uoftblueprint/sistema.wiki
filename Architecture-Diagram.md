@@ -1,4 +1,4 @@
-![Sistema App Architecture nov 10](https://user-images.githubusercontent.com/76456096/201034507-6ec4ad0e-f92b-4345-8355-3a17c56d00a1.jpeg)
+![Sistema App Architecture](https://user-images.githubusercontent.com/76456096/201189313-6c0483d7-5fe8-428d-bd20-b99adcbf5d34.jpeg)
 
 _Last uploaded Nov 10, 2022._
 
