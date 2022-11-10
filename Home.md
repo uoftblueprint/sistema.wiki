@@ -7,6 +7,7 @@ App architecture:
 
 Model Documentation: 
 * [Models and AsyncStorage Keys](https://github.com/uoftblueprint/sistema/wiki/Models-and-AsyncStorage-Keys)
+* react-native-fs file paths
 
 API Documentation: 
 
