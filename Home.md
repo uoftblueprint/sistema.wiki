@@ -11,14 +11,9 @@ Model Documentation:
 API Documentation: 
 
 * [API Documentation Template](https://github.com/uoftblueprint/the-period-purse/wiki/API-Documentation-Template)
-* [Onboarding + Cycle + Info + Settings API](https://github.com/uoftblueprint/the-period-purse/wiki/Onboarding,-Cycle,-Info,-Settings-API)
-* [Log Daily Symptoms + Log Multiple Symptoms API](https://github.com/uoftblueprint/the-period-purse/wiki/Log-Daily-Symptoms,-Log-Multiple-Symptoms-API)
-* [Calendar API](https://github.com/uoftblueprint/the-period-purse/wiki/Calendar-API)
-
-Misc. Documentation: 
-* [SVG Color Change](https://github.com/uoftblueprint/the-period-purse/wiki/SVG-Color-Change)
-* [Installing Debugger](https://github.com/uoftblueprint/the-period-purse/wiki/Installing-Debugger)
-* [Common Setup Errors](https://github.com/uoftblueprint/the-period-purse/wiki/Common-Setup-Errors)
+* Lesson plan API
+* Searching Drive
+* Home Page API
 
 Help Pages:
 
