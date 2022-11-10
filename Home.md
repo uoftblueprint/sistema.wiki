@@ -2,6 +2,7 @@ Welcome to the Sistema wiki!
 
 App architecture: 
 * [Architecture Diagram](https://github.com/uoftblueprint/sistema/wiki/Architecture-Diagram)
+* Example Navigator File (_Coming soon..._)
 * [Example API Service File](https://github.com/uoftblueprint/sistema/wiki/Example-API-Service-File)
 
 Model Documentation: 
