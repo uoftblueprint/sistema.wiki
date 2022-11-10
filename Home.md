@@ -13,7 +13,7 @@ API Documentation:
 
 * [API Documentation Template](https://github.com/uoftblueprint/the-period-purse/wiki/API-Documentation-Template)
 * Lesson plan API
-* Searching Drive
+* Searching Google Drive API
 * Home Page API
 
 Help Pages:
