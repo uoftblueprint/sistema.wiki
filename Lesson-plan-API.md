@@ -20,7 +20,7 @@
 ``` static setLessonPlan(lesson: LessonPlan): none```
 
 ### Returns
-- Returns int (0 if file doesn't exist)
+- Returns none
 
 ## ```getLessonPlan```
 - Creates and returns a LessonPlan object
