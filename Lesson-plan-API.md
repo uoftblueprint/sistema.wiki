@@ -2,7 +2,7 @@
 
 ## ```setLessonPlan```
 - Store a lesson plan on the app’s local backend
-- Saves object to JSON structure as "LESSON_NAME.json":
+- Saves object to JSON structure as "LESSON_NAME.json" using RNFS.writeFile:
 ```
 {
   "name": "lesson_name",
