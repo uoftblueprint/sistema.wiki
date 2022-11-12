@@ -24,10 +24,10 @@
 
 ## ```getLessonPlan```
 - Creates and returns a LessonPlan object
-- Check for JSON using using RNFS.exists and RNFS.readFile, destructure into new object
+- Check for JSON using RNFS.exists and RNFS.readFile, destructure into new object
 
 ### Signature
-``` static GETLessonPlanSize(name: str): int```
+``` static getLessonPlan(name: str): int```
 
 ### Returns
 - Returns int (0 if file doesn't exist)
@@ -35,6 +35,7 @@
 
 ## ```getAllLessonPlans```
 - Returns an array of LessonPlan names. Does not require the content of each LessonPlan
+- reads each LessonPlan name using RNFS.readFile
 
 ### Signature
 ``` static GETLessonPlanSize(name: str): int```
