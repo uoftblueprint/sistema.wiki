@@ -9,7 +9,7 @@ BLANK FORMAT BELOW
 
 # \<App Page\> 
 
-## ```/<API Method Name/>```
+## ```/<deleteAllData()/>```
 - Add a description about what the method does
 - What ```react-native-fs (RNFS) API(s)``` and/or ```Google Drive API(s)``` does it call? In what order? 
 - Are there iOS or Android-only RNFS APIs you might need to be calling here?
