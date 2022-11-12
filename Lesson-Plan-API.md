@@ -46,7 +46,7 @@
 
 ## ```setLessonPlanName```
 - Rename a lesson plan. Throws an error if the lesson plan doesn’t exist or if renamed to an existing name
-- Uses RNFS.moveFile with the original filename and the new filename
+- Uses RNFS.moveFile() with the original filename and the new filename
 
 ### Signature
 ``` static GETLessonPlanSize(old_name: str, new_name): none```
