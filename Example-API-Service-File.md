@@ -1,27 +1,26 @@
-This is an example of a service file, and how to call AsyncStorage APIs. Note that other files in the ```/onboarding``` will then be able to call these functions by importing ```OnboardingService``` and calling ```OnboardingService.PostInitialPeriodLength()```
+This is an example of a service file, and how to call React-Native-FS APIs. Note that other files will then be able to call these functions by importing ```LessonPlanService``` and calling ```LessonPlanService.setLessonPlanName()```
 
-The purpose of this is so AsyncStorage API calls and parameter/return value validation are separate from our front-end code. Do not use AsyncStorage API calls in non-service files! 
+The purpose of this is so React-Native-FS API calls and parameter/return value validation are separate from our front-end code. Do not use React-Native-FS API calls in non-service files! 
 
-**Please refer here for AsyncStorage docs for usage specifics: https://react-native-async-storage.github.io/async-storage/docs/usage/**
+**Please refer here for React-Native-FS docs for usage specifics: https://github.com/itinance/react-native-fs**
 
 ### ```LessonPlanService.js```
 ```
-import AsyncStorage from '@react-native-async-storage/async-storage';
+var RNFS = require('react-native-fs');
 
-const LessonPlanService= {
+const LessonPlanService = {
     // All APIs for LessonPlan should be here
 
     setLessonPlanName: async function(value) {
         try {
-            const v = await AsyncStorage.setItem('key', value);
+            const v = await RNFS.writeFile(path, 'Lorem ipsum dolor sit amet', 'utf8')
             console.log(v);
             return v;
         } catch (e) {
             // There was an error
         }
-    }
-
-
+    },
+    ...
 };
 
 export default LessonPlanService;
