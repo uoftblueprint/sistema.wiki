@@ -27,10 +27,10 @@
 - Check for JSON using RNFS.exists and RNFS.readFile, destructure into new object
 
 ### Signature
-``` static getLessonPlan(name: str, filepath: string): int```
+``` static getLessonPlan(name: str, filepath: string): lesson```
 
 ### Returns
-- Returns int (0 if file doesn't exist)
+- Returns LessonPlan object
 
 
 ## ```getAllLessonPlans```
