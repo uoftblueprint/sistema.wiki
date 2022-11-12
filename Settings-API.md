@@ -1,11 +1,3 @@
-Helpful pages: 
-- JS types: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures (JS is not strongly typed but let's be certain of what values are expected and retrieved)
-
-***
-
-BLANK FORMAT BELOW
-
-***
 
 # \<Settings\> 
 
