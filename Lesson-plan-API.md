@@ -55,10 +55,11 @@
 
 
 ## ```deleteLessonPlan```
-- Delete a lesson plan
+- Delete a lesson plan using the lesson plan name
+- Uses RNFS.unlink() with the filepath and lesson name
 
 ### Signature
-``` static GETLessonPlanSize(name: str): int```
+``` static deleteLessonPlan(name: str): none```
 
 ### Returns
-- Returns int (0 if file doesn't exist)
+- Returns none
