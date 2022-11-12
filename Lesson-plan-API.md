@@ -2,9 +2,22 @@
 
 ## ```setLessonPlan```
 - Store a lesson plan on the app’s local backend
+- Saves object to JSON structure as "LESSON_NAME.json":
+```
+{
+  "name": "lesson_name",
+  "warmup": [
+    { "type": "text", "text": "warmup1" },
+    { "type": "activity_card", "activity_card": "a1.jpg" }
+  ],
+  "main_lesson": [],
+  "cooldown": [],
+  "notes": ["note1", "note2"]
+}
+```
 
 ### Signature
-``` static GETLessonPlanSize(name: str): int```
+``` static setLessonPlan(lesson: LessonPlan): none```
 
 ### Returns
 - Returns int (0 if file doesn't exist)
