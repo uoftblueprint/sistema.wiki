@@ -27,7 +27,7 @@
 - Check for JSON using RNFS.exists and RNFS.readFile, destructure into new object
 
 ### Signature
-``` static getLessonPlan(name: str): int```
+``` static getLessonPlan(name: str, filepath: string): int```
 
 ### Returns
 - Returns int (0 if file doesn't exist)
@@ -38,11 +38,10 @@
 - reads each LessonPlan name using RNFS.readFile
 
 ### Signature
-``` static GETLessonPlanSize(name: str): int```
+``` static getAllLessonPlans(filepath: string): string []```
 
 ### Returns
-- Returns int (0 if file doesn't exist)
-
+- Returns array
 
 ## ```setLessonPlanName```
 - Rename a lesson plan. Throws an error if the lesson plan doesn’t exist or if renamed to an existing name
