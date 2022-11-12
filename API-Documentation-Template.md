@@ -11,10 +11,11 @@ BLANK FORMAT BELOW
 
 ## ```/<API Method Name/>```
 - Add a description about what the method does
-- What ```react-native-fs API(s)``` does it call? In what order? 
-- What does it store/modify? What ```key``` are you storing the value with in AsyncStorage? 
-- What does it retrieve? What ```key``` are you looking up in AsyncStorage? Is it ok if it's not there? 
-- What does it delete? What ```key``` are you deleting in AsyncStorage?
+- What ```react-native-fs (RNFS) API(s)``` and/or ```Google Drive API(s)``` does it call? In what order? 
+- Are there iOS or Android-only RNFS APIs you might need to be calling here?
+- What does it store/modify? What file stucture are you storing the value with in RNFS? 
+- What does it retrieve? What file are you looking up in RNFS? Is it ok if it's not there? 
+- What does it delete? What file are you deleting in RNFS?
 
 ### Signature
 ``` static functionName(x: string, y: boolean): ReturnType ```
@@ -24,18 +25,20 @@ BLANK FORMAT BELOW
 
 ***
 
-EXAMPLE BELOW (This is not a method we need on the app it's just a random one I'm using as an example)
+EXAMPLE BELOW (This is not a method we need on the app, it's just a random one I'm using as an example)
 
 ***
 
-# Calendar
+# LessonPlan
 
-## ```setLessonPlanName```
-- This will get the user's record flow level on Christmas given the year
-- Calls ```AsyncStorage.getItem()``` using the given year as a key 
+## ```GETLessonPlanSize```
+- This will get the lesson plan size in bytes
+- Generate filepath using `name`
+- Calls ```RNFS.stat(<filepath>)``` which returns Promise\<StatResult\>
+    - Then return `statResult.size` or 0 if file doesn't exist
 
 ### Signature
-``` static GETPeriodFlowOnChristmas(year: number): string ```
+``` static GETLessonPlanSize(name: str): int```
 
 ### Returns
-- Returns string from values {``` LIGHT, MEDIUM, HEAVY, SPOTTING ```} or NULL 
+- Returns int (0 if file doesn't exist)
