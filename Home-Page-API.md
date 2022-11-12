@@ -31,14 +31,11 @@ EXAMPLE BELOW (This is not a method we need on the app, it's just a random one I
 
 # LessonPlan
 
-## ```GETLessonPlanSize```
-- This will get the lesson plan size in bytes
-- Generate filepath using `name`
-- Calls ```RNFS.stat(<filepath>)``` which returns Promise\<StatResult\>
-    - Then return `statResult.size` or 0 if file doesn't exist
+## ```GetFeaturedActivityCards```
+Returns an array of file paths for the themed activity cards featured this month. Finds the activity cards in the Sistema [Curriculum Materials](https://drive.google.com/drive/folders/1dki-Xc9XusQm86IvIjNC23Rv8rtQQTs-) folder and downloads them if they’re not cached.
 
 ### Signature
-``` static GETLessonPlanSize(name: str): int```
+``` GetFeaturedActivityCards(XXX to do): []```
 
 ### Returns
-- Returns int (0 if file doesn't exist)
+- Returns an array from RNFS
