@@ -19,7 +19,7 @@ BLANK FORMAT BELOW
 - What does it delete? What file are you deleting in RNFS?
 
 ### Signature
-``` static functionName(x: string, y: boolean): ReturnType ```
+``` static deleteAllData(): ReturnType ```
 
 ### Returns
 - What does it return? In most cases a promise, but if you are retrieving a value, specify the type, or domain of values if applicable  
