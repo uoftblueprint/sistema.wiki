@@ -34,7 +34,8 @@ BLANK FORMAT BELOW
 ### Signature
 ``` static getActivityCards(search: string): Blob ```
 
-### Returns Blob
+### Returns 
+-Blob
 
 
 
@@ -51,7 +52,8 @@ BLANK FORMAT BELOW
 ### Signature
 ``` static downloadActivityCard(id: string): Returns string```
 
-### Return string
+### Return
+- String
 
 ## ```/<deleteActivityCard(filepath: string)/>```
 - Delete an activity card image file stored in RNFS, throws error otherwise
@@ -61,7 +63,8 @@ BLANK FORMAT BELOW
 ### Signature
 ``` static deleteActivityCards(filepath: string): Promise```
 
-### Return Promise
+### Return 
+- Promise
 
 ## ```/<copyLessonPlan(filepath: string)/>```
 - Copy/duplicate a lesson plan and return the new filepath. Throw an error if the lesson plan being copied doesn’t exist.
@@ -73,5 +76,6 @@ BLANK FORMAT BELOW
 ### Signature
 ``` static copyActivityCards(filepath: string): String ```
 
-### Returns String
+### Returns 
+- String
 
