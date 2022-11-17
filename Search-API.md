@@ -29,7 +29,7 @@ Helpful pages:
 ``` static getActivityCards(search: string): Blob ```
 
 ### Returns 
--Blob
+- Blob
 
 
 
