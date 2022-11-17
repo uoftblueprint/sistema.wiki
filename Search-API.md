@@ -41,7 +41,7 @@ Helpful pages:
 - React Native Fs ```writeFile(filepath: string, contents: string, encoding?: string)```
 - Not using any android or iOS specific RNFS
 - Stores activity card in RNFS
-- Retrieves and deletes nothing from RNFS
+- Checks if a filepath already exists
 
 ### Signature
 ``` static downloadActivityCard(id: string): Returns string```
