@@ -12,9 +12,9 @@ Model Documentation:
 API Documentation: 
 
 * [API Documentation Template](https://github.com/uoftblueprint/the-period-purse/wiki/API-Documentation-Template)
-* Lesson plan API
-* Searching Google Drive API
-* Home Page API
+* [Lesson plan API](https://github.com/uoftblueprint/sistema/wiki/Lesson-Plan-API)
+* [Searching Google Drive API](https://github.com/uoftblueprint/sistema/wiki/Search-API)
+* [Home Page API](https://github.com/uoftblueprint/sistema/wiki/Home-Page-API)
 
 Help Pages:
 
