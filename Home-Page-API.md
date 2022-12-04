@@ -7,9 +7,9 @@ BLANK FORMAT BELOW
 
 ***
 
-# \<HomePage\> 
+# HomePage
 
-## ```/<GetFeaturedActivityCards()>```
+## ```GetFeaturedActivityCards()```
 Returns an array of file paths for the themed activity cards featured this month. Finds the activity cards in the Sistema [Curriculum Materials](https://drive.google.com/drive/folders/1dki-Xc9XusQm86IvIjNC23Rv8rtQQTs-) folder and downloads them if they’re not cached.
 
 Using, in order: 
