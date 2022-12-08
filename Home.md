@@ -16,6 +16,9 @@ API Documentation:
 * [Searching Google Drive API](https://github.com/uoftblueprint/sistema/wiki/Search-API)
 * [Home Page API](https://github.com/uoftblueprint/sistema/wiki/Home-Page-API)
 
+Package Documentation:
+* [react-native-svg-transformer](https://github.com/uoftblueprint/sistema/wiki/SVG-guide)
+
 Help Pages:
 
 * [A Guide to Branching](https://github.com/uoftblueprint/sistema/wiki/A-Guide-to-Branching)
