@@ -1,6 +1,6 @@
 # LessonPlan
 
-## ```setLessonPlan```
+## ```saveLessonPlan```
 - Store a lesson plan on the app’s local backend
 - Saves object to JSON structure as "LESSON_NAME.json" using RNFS.writeFile:
 ```
@@ -34,7 +34,7 @@
 - Returns LessonPlan object
 
 
-## ```getAllLessonPlans```
+## ```getAllLessonPlanNames```
 - Returns an array of LessonPlan names. Does not require the content of each LessonPlan
 - Reads each LessonPlan name using RNFS.readFile
 - If no LessonPlans exist, error is thrown
