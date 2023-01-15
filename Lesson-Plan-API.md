@@ -17,7 +17,7 @@
 ```
 
 ### Signature
-``` static setLessonPlan(lesson: LessonPlan): none```
+``` static saveLessonPlan(lesson: LessonPlan): none```
 
 ### Returns
 - Returns none
@@ -40,7 +40,7 @@
 - If no LessonPlans exist, error is thrown
 
 ### Signature
-``` static getAllLessonPlans(filepath: string): string []```
+``` static getAllLessonPlanNames(filepath: string): string []```
 
 ### Returns
 - Returns array
