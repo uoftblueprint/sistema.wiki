@@ -50,7 +50,7 @@
 - Uses RNFS.moveFile() with the original filename and the new filename
 
 ### Signature
-``` static GETLessonPlanSize(old_name: str, new_name): none```
+``` static setLessonPlanName(old_name: str, new_name: str): none```
 
 ### Returns
 - Returns none
