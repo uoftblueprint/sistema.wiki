@@ -28,7 +28,7 @@
 - If the name/file does not exist, then error is thrown
 
 ### Signature
-``` static getLessonPlan(name: str, filepath: string): lesson```
+``` static getLessonPlan(name: str): lesson```
 
 ### Returns
 - Returns LessonPlan object
@@ -40,7 +40,7 @@
 - If no LessonPlans exist, error is thrown
 
 ### Signature
-``` static getAllLessonPlanNames(filepath: string): string []```
+``` static getAllLessonPlanNames(): string []```
 
 ### Returns
 - Returns array
@@ -72,7 +72,7 @@
 - Make sure to check the lesson plan already exists first!
 
 ### Signature
-``` static favouriteLessonPlan(lesson: LessonPlan): none```
+``` static favouriteLessonPlan(name: str): none```
 
 ### Returns
 - Returns none
@@ -83,7 +83,7 @@
 - Make sure to check the lesson plan already exists first!
 
 ### Signature
-``` static unFavouriteLessonPlan(lesson: LessonPlan): none```
+``` static unFavouriteLessonPlan(name: str): none```
 
 ### Returns
 - Returns none
