@@ -65,3 +65,25 @@
 
 ### Returns
 - Returns none
+
+## ```favouriteLessonPlan```
+- Move a given lesson plan from the `Default` directory into the `Favourited` directory
+- Uses RNFS.moveFile()
+- Make sure to check the lesson plan already exists first!
+
+### Signature
+``` static favouriteLessonPlan(lesson: LessonPlan): none```
+
+### Returns
+- Returns none
+
+## ```unFavouriteLessonPlan```
+- Move a given lesson plan from the `Favourited` directory into the `Default` directory
+- Uses RNFS.moveFile()
+- Make sure to check the lesson plan already exists first!
+
+### Signature
+``` static unFavouriteLessonPlan(lesson: LessonPlan): none```
+
+### Returns
+- Returns none
