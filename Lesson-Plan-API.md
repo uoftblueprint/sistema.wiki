@@ -1,5 +1,7 @@
 # LessonPlan
 
+Psst: here's how to [test your local storage calls](https://github.com/uoftblueprint/sistema/wiki/Testing-Local-Storage-Calls)!
+
 ## ```saveLessonPlan```
 - Store a lesson plan on the app’s local backend
 - Saves object to JSON structure as "LESSON_NAME.json" using RNFS.writeFile:
