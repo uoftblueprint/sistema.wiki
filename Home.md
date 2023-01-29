@@ -24,3 +24,4 @@ Help Pages:
 * [A Guide to Branching](https://github.com/uoftblueprint/sistema/wiki/A-Guide-to-Branching)
 * [A Guide to Bug Fixing](https://github.com/uoftblueprint/sistema/wiki/A-Guide-to-Bug-Fixing)
 * [Tips on how to do Code Reviews](https://github.com/uoftblueprint/sistema/wiki/Tips-on-how-to-Code-Reviews)
+* [A Guide to Testing Local Storage](https://github.com/uoftblueprint/sistema/wiki/Testing-Local-Storage-Calls)
