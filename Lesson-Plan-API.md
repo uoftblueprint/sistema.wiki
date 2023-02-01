@@ -8,12 +8,18 @@ Psst: here's how to [test your local storage calls](https://github.com/uoftbluep
 ```
 {
   "name": "lesson_name",
-  "warmup": [
-    { "type": "text", "text": "warmup1" },
-    { "type": "activity_card", "activity_card": "a1.jpg" }
+  "warmUp": [
+    {
+      "type": "text",
+      "content": "warmup1"
+    },
+    {
+      "type": "activity_card",
+      "content": "a1.jpg"
+    }
   ],
-  "main_lesson": [],
-  "cooldown": [],
+  "mainLesson": [],
+  "coolDown": [],
   "notes": ["note1", "note2"]
 }
 ```
