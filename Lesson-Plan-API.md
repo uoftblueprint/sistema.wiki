@@ -11,11 +11,13 @@ Psst: here's how to [test your local storage calls](https://github.com/uoftbluep
   "warmUp": [
     {
       "type": "text",
+      "name": "text",
       "content": "warmup1"
     },
     {
-      "type": "activity_card",
-      "content": "a1.jpg"
+      "type": "activity",
+      "name": "C Sharp",
+      "content": "dir/path/to/card"
     }
   ],
   "mainLesson": [],
